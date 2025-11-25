@@ -1,0 +1,48 @@
+section{
+    min-height :100vh;
+    width :80%;
+    margin: 0 auto;
+    margin-top: 70px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.title{
+    font-size: 3rem;
+    margin:2rem 0rem;
+
+}
+.title2{
+    font-size: 1.5rem;
+    margin:2rem 0rem;
+    text-align: center;
+}
+.title2:hover{
+    font-size: #adc178;
+}
+details{
+    margin-top: 10px;
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-bottom: 20px;
+
+}
+summary{
+    background: #adc178;
+    padding: 20px;
+    border-radius: 6px;
+    gap: 20px;;
+}
+summary:hover{
+    background: #dde5b6;
+}
+details P{
+    background-color: #dde5b6;
+    padding: 20px;
+    margin-left: 10px;
+
+}
+
+th{
+    gap: 20px;
+}
